@@ -1,0 +1,29 @@
+provider:
+  api_key_env: OPENAI_API_KEY
+  base_url_env: OPENAI_BASE_URL
+  model: deepseek-chat
+  planner_model: deepseek-chat
+  writer_model: deepseek-chat
+  revision_model: deepseek-chat
+  temperature: 0.8
+  timeout_seconds: 120
+  max_retries: 3
+
+generation:
+  preset: fiction
+  target_pages: 1000
+  words_per_page: 275
+  min_chapters: 40
+  max_chapters: 80
+  section_size_words: 1200
+  sections_per_chapter: 4
+  resume: true
+  chapter_target_tolerance: 0.15
+
+output:
+  project_root: projects
+  chapter_format: md
+  build_pdf: true
+  pdf_filename: book.pdf
+  merged_manuscript_filename: manuscript.md
+  html_filename: manuscript.html

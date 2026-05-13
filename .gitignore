@@ -1,0 +1,10 @@
+node_modules/
+venv/
+.venv/
+build/
+dist/
+.dart_tool/
+.idea/
+.vscode/
+*.db
+*.log
